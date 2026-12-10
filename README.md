@@ -1,3 +1,5 @@
+> Referencia — contenido estable, no se mantiene activamente. Para material actualizado, ver [btl1-field-notes](https://github.com/Nervi0z/btl1-field-notes).
+
 <div align="center">
   <img src="./assets/img/header.svg" alt="blue-team-tools" width="100%"/>
 </div>
